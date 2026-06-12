@@ -1,0 +1,6 @@
+{
+  "name": "Restaurant Business Website",
+  "description": "A premium, responsive, and highly customizable restaurant business template featuring advanced menu filters, online ordering options, dynamic table reservations, and customer loyalty program tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
